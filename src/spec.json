@@ -1,0 +1,184 @@
+{
+  "title": "Registro presenze del laboratorio",
+  "description": "Consultazione e aggiornamento delle presenze, degli orari e delle attività svolte nel laboratorio didattico.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Registro presenze",
+      "description": "Elenco delle presenze giornaliere e delle attività svolte.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "Presenti",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Lumo",
+          "09:00",
+          "10:30",
+          "Esperimenti con forme",
+          "Presente"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "09:05",
+          "10:30",
+          "Esperimenti con forme",
+          "Presente"
+        ],
+        [
+          "12/05/2026",
+          "Nubi",
+          "09:10",
+          "10:20",
+          "Esperimenti con forme",
+          "Presente"
+        ],
+        [
+          "13/05/2026",
+          "Lumo",
+          "09:00",
+          "10:30",
+          "Costruzione di modelli",
+          "Presente"
+        ],
+        [
+          "13/05/2026",
+          "Vela",
+          "09:15",
+          "10:30",
+          "Costruzione di modelli",
+          "Presente"
+        ],
+        [
+          "13/05/2026",
+          "Nubi",
+          "—",
+          "—",
+          "Costruzione di modelli",
+          "Assente"
+        ],
+        [
+          "14/05/2026",
+          "Lumo",
+          "09:00",
+          "10:15",
+          "Osservazione dei materiali",
+          "Presente"
+        ],
+        [
+          "14/05/2026",
+          "Vela",
+          "09:08",
+          "10:15",
+          "Osservazione dei materiali",
+          "Presente"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta",
+        "Esito"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività del laboratorio",
+      "description": "Riepilogo delle attività didattiche svolte e della partecipazione registrata.",
+      "metrics": [
+        {
+          "label": "Attività svolte",
+          "value": "6"
+        },
+        {
+          "label": "Partecipanti presenti",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Esperimenti con forme",
+          "Lumo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Esperimenti con forme",
+          "Vela",
+          "85 min",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Esperimenti con forme",
+          "Nubi",
+          "70 min",
+          "Completata"
+        ],
+        [
+          "13/05/2026",
+          "Costruzione di modelli",
+          "Lumo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "13/05/2026",
+          "Costruzione di modelli",
+          "Vela",
+          "75 min",
+          "Completata"
+        ],
+        [
+          "14/05/2026",
+          "Osservazione dei materiali",
+          "Lumo",
+          "75 min",
+          "Completata"
+        ],
+        [
+          "14/05/2026",
+          "Osservazione dei materiali",
+          "Vela",
+          "67 min",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ]
+    }
+  ]
+}
